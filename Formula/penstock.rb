@@ -1,8 +1,8 @@
 class Penstock < Formula
   desc "Check, lint, lay out, draw and deploy BPMN diagrams from the command line"
-  homepage "https://kern0x1b.github.io/penstock-release/"
-  url "https://registry.npmjs.org/@kern0x1b/penstock-cli/-/penstock-cli-26.11.2.tgz"
-  sha256 "13c4fcd299c1743bbcfc9533c3df42cfee1ff1321a0e700aaa63481b41c70ac2"
+  homepage "https://getpenstock.com/"
+  url "https://registry.npmjs.org/@kern0x1b/penstock-cli/-/penstock-cli-26.12.0.tgz"
+  sha256 "5996cb8f63803de0b269f873fc425f8b8a1df2c47fc9f88b8a702f66ee70c193"
   license :cannot_represent
 
   depends_on "node"
